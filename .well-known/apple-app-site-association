@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["N43ZTWD6DP.com.austin.MochiPets"],
+        "components": [
+          { "/": "/add", "comment": "加朋友：/add?c=好友碼" },
+          { "/": "/add/", "comment": "加朋友（結尾有斜線）" },
+          { "/": "/join", "comment": "加入讀書群組：/join?g=群組碼" },
+          { "/": "/join/", "comment": "加入讀書群組（結尾有斜線）" }
+        ]
+      }
+    ]
+  }
+}
